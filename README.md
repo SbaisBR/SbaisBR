@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://avatars.githubusercontent.com/u/128050288?v=4" alt="Luiz Felipe" width="110" />
+<img src="./avatar.png" alt="Luiz Felipe" width="120" />
 
 # Luiz Felipe
 
